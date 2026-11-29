@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:26:25.168127+00:00",
+  "generatedAt": "2026-11-29T15:28:12.456322+00:00",
   "mode": "live",
   "warnings": [
     "No usable Auto Trader previews were returned today.",
@@ -7,40 +7,6 @@
   ],
   "method": "search-index-previews-and-manual-input",
   "listings": [
-    {
-      "id": "web-dae9d73ed96c",
-      "title": "BMW Z3 m roadster For Sale",
-      "description": "BMW Z3 2.8 Roadster Manual 2793cc · Petrol · 20,804 miles · Manual · 5 speed · RHD £13,995 Spotlight. Z3 Roadster 1.9 140hp 1900cc · Petrol · 102,000 kilometres",
-      "url": "https://www.carandclassic.com/list/10/z3%20m%20roadster/",
-      "source": "Car & Classic",
-      "price": 13995,
-      "mileage": 20804,
-      "year": 0,
-      "engine": "3.2",
-      "location": "",
-      "foundAt": "2026-11-28T15:26:14.946967+00:00",
-      "isDemo": false,
-      "expectedPrice": 21350,
-      "priceDifference": 34,
-      "dealScore": 10.0,
-      "conditionScore": 3.4,
-      "overallScore": 7.0,
-      "confidence": 70,
-      "reasons": [
-        {
-          "text": "34% below the modelled benchmark",
-          "type": "positive"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
     {
       "id": "web-ba18a46178b9",
       "title": "Used 1997 BMW Z3 for sale",
@@ -52,7 +18,7 @@
       "year": 1997,
       "engine": "2.8",
       "location": "",
-      "foundAt": "2026-11-28T15:26:16.890347+00:00",
+      "foundAt": "2026-11-29T15:28:04.700614+00:00",
       "isDemo": false,
       "expectedPrice": 7200,
       "priceDifference": 50,
@@ -76,59 +42,29 @@
       ]
     },
     {
-      "id": "web-ef627505b036",
-      "title": "Used 1999 BMW Z3 for sale",
-      "description": "Check out this BMW Z SERIES Z3 ROADSTER 1999 for sale on PistonHeads. Get in ... BMW Z SERIES Z3 ROADSTER 1999. £1,800. Mileage: 141,000 mi. Prev owners: 0.",
-      "url": "https://www.pistonheads.com/buy/listing/19031243",
+      "id": "web-ce5e4e37cc83",
+      "title": "Used 2000 BMW Z3 for sale",
+      "description": "2000 BMW Z3. BMW Z3 Z3 ROADSTER 2-Door. £4,000or finance this car. Mileage: 58,866 mi. Prev owners: 0. Engine: 2.0L. Horsepower: 148 BHP. Fuel: Petrol. Gearbox ...",
+      "url": "https://www.pistonheads.com/buy/listing/18673826",
       "source": "PistonHeads",
-      "price": 1800,
+      "price": 4000,
       "mileage": 0,
-      "year": 1999,
-      "engine": "unknown",
+      "year": 2000,
+      "engine": "2.0",
       "location": "",
-      "foundAt": "2026-11-28T15:26:16.890398+00:00",
+      "foundAt": "2026-11-29T15:28:04.700666+00:00",
       "isDemo": false,
-      "expectedPrice": 5800,
-      "priceDifference": 69,
-      "dealScore": 10.0,
+      "expectedPrice": 5350,
+      "priceDifference": 25,
+      "dealScore": 9.7,
       "conditionScore": 3.4,
-      "overallScore": 7.0,
-      "confidence": 50,
+      "overallScore": 6.9,
+      "confidence": 65,
       "reasons": [
         {
-          "text": "69% below the modelled benchmark",
+          "text": "25% below the modelled benchmark",
           "type": "positive"
         },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-d358a226b716",
-      "title": "143 bhp 62000 mls BMW Z3 1.9i 5 speed manual",
-      "description": "1997 BMW Z3 Red Manual, 5 speed Right Hand Drive in Sheffield, England, United Kingdom - For Sale | Car & Classic, £4250 Fantastic Z3 Roadster ...",
-      "url": "https://www.carandclassic.com/l/C1985082",
-      "source": "Car & Classic",
-      "price": 0,
-      "mileage": 0,
-      "year": 1997,
-      "engine": "1.9",
-      "location": "",
-      "foundAt": "2026-11-28T15:26:14.947275+00:00",
-      "isDemo": false,
-      "expectedPrice": 4200,
-      "priceDifference": 0,
-      "dealScore": 5.7,
-      "conditionScore": 3.4,
-      "overallScore": 4.7,
-      "confidence": 45,
-      "reasons": [
         {
           "text": "Service evidence is not stated",
           "type": "neutral"
@@ -143,14 +79,14 @@
       "id": "web-d0d68c6d60df",
       "title": "NOT USED Reebok INSTAPUMP FURY UNISEX — CHROMAT ...",
       "description": "1997 BMW Z3 Roadster for sale - Used - 1900 GBP in Bedworth, Warwickshire. 1900 GBP. 1997 BMW Z3 Roadster. Bedworth, Warwickshire. 136 E km · Rolex Sky Dweller ...",
-      "url": "https://www.google.com/goto?url=CAEShAEBxCJF1wJloasRmOm1WZc9cPZYFCo_OlUrT0hjlfMMnp65o7yxyLL6lBG5e-AtCJqiyrd_qy4ZXZHXS3Iaki2rddlTWbcuFIn7ewThNyfSR2-zVd9VFi_tHJdc26KhOAYyVLwLIldKSLAgtT7fHPI_HNafXKqf5AADvyakU7Xq9CGEgoU&gsessionid=DMfpJdnYMQHtPApHV6P5T80SAi508Ski1pBofZ2kR9hG62UUfhwvPQ",
+      "url": "https://www.google.com/goto?url=CAEShAEBxCJF1x3hib91uT6v_cbgSOReIcOXIZC97xu3L-GGXlvNQ9qTIbENACtm3qljpX7nUafqoIqsp15qMR1StdZdMB8V0mEnRCqNx41fyXEDElxH_3knBc7_uCbkhKsqCXROK_IUtfRJVrpD1cJPmkSAxfhVHBt2b8Wehv3TKSU7oLrQkj8&gsessionid=LDqkGlDCyPKok9t9Px3hrJiCydFa244tSpKqmCHUQKO_5iOIkxLuFQ",
       "source": "Facebook",
       "price": 0,
       "mileage": 0,
       "year": 1997,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-11-28T15:26:25.159300+00:00",
+      "foundAt": "2026-11-29T15:28:12.447526+00:00",
       "isDemo": false,
       "expectedPrice": 5500,
       "priceDifference": 0,
@@ -180,7 +116,7 @@
       "year": 1999,
       "engine": "2.8",
       "location": "",
-      "foundAt": "2026-11-28T15:26:16.890277+00:00",
+      "foundAt": "2026-11-29T15:28:04.700546+00:00",
       "isDemo": false,
       "expectedPrice": 7600,
       "priceDifference": 0,
@@ -188,6 +124,66 @@
       "conditionScore": 3.4,
       "overallScore": 4.7,
       "confidence": 45,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "web-6442acda20de",
+      "title": "1999 BMW Z3 Roadster price list & specifications booklet - -",
+      "description": "An original 1999 BMW Z3 Roadster car price list & specifications booklet for the cars sold in the England. It is a 10 page booklet the was published by BMW GB.",
+      "url": "https://www.ebay.co.uk/itm/264720318952",
+      "source": "eBay",
+      "price": 0,
+      "mileage": 0,
+      "year": 1999,
+      "engine": "unknown",
+      "location": "",
+      "foundAt": "2026-11-29T15:28:07.202122+00:00",
+      "isDemo": false,
+      "expectedPrice": 5800,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 30,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "web-3cfdfa71908c",
+      "title": "welly bmw z3 roadster 2.8 car",
+      "description": "Find many great new & used options and get the best deals for welly bmw z3 roadster 2.8 car at the best online prices at eBay UK!",
+      "url": "https://www.ebay.co.uk/itm/226391736928",
+      "source": "eBay",
+      "price": 0,
+      "mileage": 0,
+      "year": 0,
+      "engine": "2.8",
+      "location": "",
+      "foundAt": "2026-11-29T15:28:07.202190+00:00",
+      "isDemo": false,
+      "expectedPrice": 7600,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 30,
       "reasons": [
         {
           "text": "Service evidence is not stated",
@@ -210,7 +206,7 @@
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-11-28T15:26:19.998676+00:00",
+      "foundAt": "2026-11-29T15:28:07.202246+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -240,7 +236,7 @@
       "year": 0,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-11-28T15:26:22.838522+00:00",
+      "foundAt": "2026-11-29T15:28:10.321944+00:00",
       "isDemo": false,
       "expectedPrice": 4050,
       "priceDifference": 0,
@@ -270,7 +266,7 @@
       "year": 2002,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-11-28T15:26:22.838648+00:00",
+      "foundAt": "2026-11-29T15:28:10.322068+00:00",
       "isDemo": false,
       "expectedPrice": 4750,
       "priceDifference": -15,
@@ -304,7 +300,7 @@
       "year": 1997,
       "engine": "2.8",
       "location": "",
-      "foundAt": "2026-11-28T15:26:25.158907+00:00",
+      "foundAt": "2026-11-29T15:28:12.447105+00:00",
       "isDemo": false,
       "expectedPrice": 7200,
       "priceDifference": 0,
@@ -334,7 +330,7 @@
       "year": 0,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-11-28T15:26:25.158967+00:00",
+      "foundAt": "2026-11-29T15:28:12.447167+00:00",
       "isDemo": false,
       "expectedPrice": 4400,
       "priceDifference": 0,
@@ -364,7 +360,7 @@
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-11-28T15:26:25.159031+00:00",
+      "foundAt": "2026-11-29T15:28:12.447236+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -394,7 +390,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-11-28T15:26:22.838594+00:00",
+      "foundAt": "2026-11-29T15:28:10.322011+00:00",
       "isDemo": false,
       "expectedPrice": 6500,
       "priceDifference": -38,
@@ -428,7 +424,7 @@
       "year": 0,
       "engine": "2.8",
       "location": "",
-      "foundAt": "2026-11-28T15:26:14.947034+00:00",
+      "foundAt": "2026-11-29T15:28:02.000174+00:00",
       "isDemo": false,
       "expectedPrice": 8550,
       "priceDifference": -64,
