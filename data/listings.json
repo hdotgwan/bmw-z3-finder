@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:14:04.202860+00:00",
+  "generatedAt": "2026-12-16T17:05:51.836533+00:00",
   "mode": "live",
   "warnings": [
     "No usable Auto Trader previews were returned today.",
@@ -10,7 +10,7 @@
     {
       "id": "web-eeab75665058",
       "title": "30 ads Used BMW Z3 Petrol Cars for Sale in England",
-      "description": "Find amazing local prices on used BMW Z3 Petrol cars for sale in England ・ 2001 BMW Z3 2.2i Roadster 2dr Petrol Manual ・ 38,474 miles Petrol £2,750",
+      "description": "Find amazing local prices on used BMW Z3 Petrol cars for sale in England ・ 2001 BMW Z3 2.2i Roadster 2dr Petrol ・ 38,474 miles Petrol £2,750 ・ 1/20 £5,985",
       "url": "https://www.gumtree.com/cars-vans-motorbikes/cars/bmw/z3/petrol/uk/england",
       "source": "Gumtree",
       "price": 2750,
@@ -18,7 +18,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-16T02:14:00.983947+00:00",
+      "foundAt": "2026-12-16T17:05:49.408337+00:00",
       "isDemo": false,
       "expectedPrice": 7000,
       "priceDifference": 61,
@@ -42,27 +42,27 @@
       ]
     },
     {
-      "id": "web-056b15c7aa7c",
-      "title": "1998 BMW Z3 1.9 Roadster – Manual",
-      "description": "Asking price £3,495 Private seller. BMW Z3 1.9 Roadster – Manual – 86,309 miles – Fresh 12- Right Hand Drive 86,309 Miles Manual, 5 speed ...",
-      "url": "https://www.carandclassic.com/l/C2254419",
-      "source": "Car & Classic",
-      "price": 3495,
-      "mileage": 86309,
-      "year": 1998,
+      "id": "web-317120a84e2c",
+      "title": "1994 Toyota MR2 - Cars & Trucks - Coalville, Leicester",
+      "description": "1994 Toyota MR2 - £14250, Used, in Coalville, England. BMW Z3 1.9 Convertible – Manual, 106,675 miles – No MOT – Ready to £1,200. Ready to Drift Kettering,",
+      "url": "https://www.facebook.com/marketplace/item/1580209590481303/",
+      "source": "Facebook",
+      "price": 1200,
+      "mileage": 106675,
+      "year": 0,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-16T02:13:53.436833+00:00",
+      "foundAt": "2026-12-16T17:05:51.830237+00:00",
       "isDemo": false,
-      "expectedPrice": 4100,
-      "priceDifference": 15,
-      "dealScore": 8.7,
+      "expectedPrice": 4000,
+      "priceDifference": 70,
+      "dealScore": 10.0,
       "conditionScore": 3.4,
-      "overallScore": 6.3,
-      "confidence": 85,
+      "overallScore": 7.0,
+      "confidence": 70,
       "reasons": [
         {
-          "text": "15% below the modelled benchmark",
+          "text": "70% below the modelled benchmark",
           "type": "positive"
         },
         {
@@ -76,51 +76,17 @@
       ]
     },
     {
-      "id": "web-fd0a376acadb",
-      "title": "BMW Z3 roadster For Sale",
-      "description": "BMW Z3 roadster For Sale ; 1998 BMW Z3 M Roadster. 3201cc · Petrol · 80,882 miles · Manual · 5 speed · RHD. £18,950 ; 2002 BMW Z3 1.9i Sport E36/7 Roadster.",
-      "url": "https://www.carandclassic.com/list/10/z3+roadster/",
-      "source": "Car & Classic",
-      "price": 18950,
-      "mileage": 80882,
-      "year": 1998,
-      "engine": "3.2",
-      "location": "",
-      "foundAt": "2026-12-16T02:13:53.436705+00:00",
-      "isDemo": false,
-      "expectedPrice": 18000,
-      "priceDifference": -5,
-      "dealScore": 6.7,
-      "conditionScore": 3.4,
-      "overallScore": 5.2,
-      "confidence": 85,
-      "reasons": [
-        {
-          "text": "5% above the modelled benchmark",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
       "id": "web-d0d68c6d60df",
-      "title": "Rare Maisto 1:18 Hummer H1 Soft Top Die-Cast ...",
-      "description": "... BMW Z3 Roadster convertible for. $5. blue Maisto Fresh Metal 1:64 scale die-cast BMW Z3 Roadster convertible. Greencastle, PA. Harley Davidson Diecast for sale ...",
-      "url": "https://www.google.com/goto?url=CAESdwHEIkXXP9jgNgy_luO2nfbLtLRgchQdCFbkDDTqKlAkJs0KznkpASgGVZoidAAeA4JB6Pmz7CHJ9vlCD4QFRrBLYd4ORxMxz2utHh8iUDBfxBwxchqwlztX5Ku0c2iXLdLs8ek_Kb80z41z3679Ica8nBzAbou-&gsessionid=2KqXEuP80wFJfwBxCe2edbio_9X7-BFj3_fBpF5pT3KyF_wmh5de1Q",
+      "title": "1969 Triumph TR6 - Boats - Brucefield, Ontario - Facebook",
+      "description": "1969 Triumph TR6 in fair shape, lots of extras, roll bar , spoked rims, new carpet etc. Condition Used - Fair. BMW Z3 for sale - Used - CA$8,000 in Sarnia, ...",
+      "url": "https://www.google.com/goto?url=CAESdQHEIkXXC_pwwdUQtloDuoZ9JKnSpLKTgOAgrMtz5eutA9x5MnmVROfLUQYpYegtO4zMMt7QDnBylnsdM179H_FapId5zuHzdpT-1WOSYyvblDHp5CnO_bNhTpCnn0VjKSWZFBhh-UU0z4_DwPPxZWqH4vlfFg&gsessionid=UIoGu1BVLXj-Ca6Xow5ZOuvuyzLnZ6XzKeNkDnlFuT2Ku7RFmizKgg",
       "source": "Facebook",
       "price": 0,
       "mileage": 0,
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-16T02:14:04.195549+00:00",
+      "foundAt": "2026-12-16T17:05:51.830531+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -128,36 +94,6 @@
       "conditionScore": 3.4,
       "overallScore": 4.7,
       "confidence": 15,
-      "reasons": [
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-6442acda20de",
-      "title": "1999 BMW Z3 Roadster price list & specifications booklet - -",
-      "description": "An original 1999 BMW Z3 Roadster car price list & specifications booklet for the cars sold in the England. It is a 10 page booklet the was published by BMW GB.",
-      "url": "https://www.ebay.co.uk/itm/264720318952",
-      "source": "eBay",
-      "price": 0,
-      "mileage": 0,
-      "year": 1999,
-      "engine": "unknown",
-      "location": "",
-      "foundAt": "2026-12-16T02:13:57.664195+00:00",
-      "isDemo": false,
-      "expectedPrice": 5800,
-      "priceDifference": 0,
-      "dealScore": 5.7,
-      "conditionScore": 3.4,
-      "overallScore": 4.7,
-      "confidence": 30,
       "reasons": [
         {
           "text": "Service evidence is not stated",
@@ -180,37 +116,7 @@
       "year": 0,
       "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-16T02:13:57.664260+00:00",
-      "isDemo": false,
-      "expectedPrice": 19000,
-      "priceDifference": 0,
-      "dealScore": 5.7,
-      "conditionScore": 3.4,
-      "overallScore": 4.7,
-      "confidence": 30,
-      "reasons": [
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-074829ad12e3",
-      "title": "Genuine BMW Z3 M Roadster Z3 1.8 1.9 2.0 2.2i 2.5 ...",
-      "description": "Genuine BMW Z3 M Roadster. Item is genuine BMW OEM and extremely well made with the gloss carbon looking stunning.",
-      "url": "https://www.ebay.co.uk/itm/167682932989",
-      "source": "eBay",
-      "price": 0,
-      "mileage": 0,
-      "year": 0,
-      "engine": "3.2",
-      "location": "",
-      "foundAt": "2026-12-16T02:13:57.664303+00:00",
+      "foundAt": "2026-12-16T17:05:45.828537+00:00",
       "isDemo": false,
       "expectedPrice": 19000,
       "priceDifference": 0,
@@ -231,16 +137,76 @@
     },
     {
       "id": "web-e73c261b2d98",
-      "title": "9 ads Used Blue BMW Z3 Cars for Sale",
-      "description": "Find amazing local prices on used Blue BMW Z3 cars for sale. Roadster Convertible Automatic Blue 2dr 2 Finance from £63 pm",
+      "title": "10 ads Used Blue BMW Z3 Cars for Sale",
+      "description": "Find amazing local prices on used Blue BMW Z3 cars for sale ✓ … 1998 BMW Z3 1.9 Roadster – Manual – 86,309 miles. BMW Z3 2.2i Roadster 2dr Petrol",
       "url": "https://www.gumtree.com/cars-vans-motorbikes/cars/bmw/z3/blue",
       "source": "Gumtree",
+      "price": 0,
+      "mileage": 86309,
+      "year": 1998,
+      "engine": "1.9",
+      "location": "",
+      "foundAt": "2026-12-16T17:05:49.408271+00:00",
+      "isDemo": false,
+      "expectedPrice": 4100,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 65,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "web-b2e97e6f307b",
+      "title": "Bmw Z3 Roadster 2.0 - Cars & Trucks",
+      "description": "1999 BMW Z3 Roadster 2.0 in Titan Silver Metallic … the cabin is finished in black leather, paired with an M-Sport steering wheel",
+      "url": "https://www.facebook.com/marketplace/item/1022057223729131/",
+      "source": "Facebook",
+      "price": 0,
+      "mileage": 0,
+      "year": 1999,
+      "engine": "2.0",
+      "location": "",
+      "foundAt": "2026-12-16T17:05:51.830171+00:00",
+      "isDemo": false,
+      "expectedPrice": 5200,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 45,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "web-516f8dbbf3a0",
+      "title": "Rare Maisto 1:18 Hummer H1 Soft Top Die-Cast ...",
+      "description": "BMW Z3 Roadster convertible for $5 blue. New - $30 in Winchester, VA",
+      "url": "https://www.facebook.com/marketplace/item/1096950590031215/",
+      "source": "Facebook",
       "price": 0,
       "mileage": 0,
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-16T02:14:00.983863+00:00",
+      "foundAt": "2026-12-16T17:05:51.830273+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -270,7 +236,7 @@
       "year": 2002,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-16T02:13:55.607874+00:00",
+      "foundAt": "2026-12-16T17:05:44.362939+00:00",
       "isDemo": false,
       "expectedPrice": 6650,
       "priceDifference": -50,
@@ -304,7 +270,7 @@
       "year": 0,
       "engine": "2.8",
       "location": "",
-      "foundAt": "2026-12-16T02:13:53.436781+00:00",
+      "foundAt": "2026-12-16T17:05:42.180121+00:00",
       "isDemo": false,
       "expectedPrice": 8550,
       "priceDifference": -64,
@@ -338,7 +304,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-16T02:13:55.607811+00:00",
+      "foundAt": "2026-12-16T17:05:44.362890+00:00",
       "isDemo": false,
       "expectedPrice": 6500,
       "priceDifference": -100,
@@ -372,7 +338,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-16T02:13:55.607912+00:00",
+      "foundAt": "2026-12-16T17:05:44.362967+00:00",
       "isDemo": false,
       "expectedPrice": 6500,
       "priceDifference": -69,
