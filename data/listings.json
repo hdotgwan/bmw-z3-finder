@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:01:40.103239+00:00",
+  "generatedAt": "2026-12-21T14:59:41.820764+00:00",
   "mode": "live",
   "warnings": [
     "No usable Auto Trader previews were returned today.",
@@ -7,108 +7,6 @@
   ],
   "method": "search-index-previews-and-manual-input",
   "listings": [
-    {
-      "id": "web-317120a84e2c",
-      "title": "1994 Toyota MR2 - Cars & Trucks - Coalville, Leicester",
-      "description": "1994 Toyota MR2 - £14250, Used, in Coalville, England. BMW Z3 1.9 Convertible – Manual, 106,675 miles – No MOT – Ready to £1,200. Ready to Drift Kettering,",
-      "url": "https://www.facebook.com/marketplace/item/1580209590481303/",
-      "source": "Facebook",
-      "price": 1200,
-      "mileage": 106675,
-      "year": 0,
-      "engine": "1.9",
-      "location": "",
-      "foundAt": "2026-12-20T12:01:40.095542+00:00",
-      "isDemo": false,
-      "expectedPrice": 4000,
-      "priceDifference": 70,
-      "dealScore": 10.0,
-      "conditionScore": 3.4,
-      "overallScore": 7.0,
-      "confidence": 70,
-      "reasons": [
-        {
-          "text": "70% below the modelled benchmark",
-          "type": "positive"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-ca08d0fa46bd",
-      "title": "Midcentury 1970's ombre bathroom suite - 월솔",
-      "description": "Bath, sink and toilet. Ombré beige and brown. BMW Z3 Roadster for sale - Used - £1,900 in Bedworth, - £13,000 in Atherstone,",
-      "url": "https://www.facebook.com/marketplace/item/1517459719971865/?locale=ko_KR",
-      "source": "Facebook",
-      "price": 1900,
-      "mileage": 0,
-      "year": 0,
-      "engine": "unknown",
-      "location": "",
-      "foundAt": "2026-12-20T12:01:40.095617+00:00",
-      "isDemo": false,
-      "expectedPrice": 5800,
-      "priceDifference": 67,
-      "dealScore": 10.0,
-      "conditionScore": 3.4,
-      "overallScore": 7.0,
-      "confidence": 35,
-      "reasons": [
-        {
-          "text": "67% below the modelled benchmark",
-          "type": "positive"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-fd0a376acadb",
-      "title": "BMW Z3 roadster For Sale",
-      "description": "BMW Z3 roadster For Sale ; 1998 BMW Z3 M Roadster. 3201cc · Petrol · 80,882 miles · Manual · 5 speed · RHD. £18,950 ; 2002 BMW Z3 1.9i Sport E36/7 Roadster.",
-      "url": "https://www.carandclassic.com/list/10/z3+roadster/",
-      "source": "Car & Classic",
-      "price": 18950,
-      "mileage": 80882,
-      "year": 1998,
-      "engine": "3.2",
-      "location": "",
-      "foundAt": "2026-12-20T12:01:31.025543+00:00",
-      "isDemo": false,
-      "expectedPrice": 18000,
-      "priceDifference": -5,
-      "dealScore": 6.7,
-      "conditionScore": 3.4,
-      "overallScore": 5.2,
-      "confidence": 85,
-      "reasons": [
-        {
-          "text": "5% above the modelled benchmark",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
     {
       "id": "web-e6d5e15239ff",
       "title": "BMW Z3 2.8 roadster For Sale",
@@ -120,7 +18,7 @@
       "year": 1998,
       "engine": "2.8",
       "location": "",
-      "foundAt": "2026-12-20T12:01:31.025799+00:00",
+      "foundAt": "2026-12-21T14:59:32.773305+00:00",
       "isDemo": false,
       "expectedPrice": 7400,
       "priceDifference": 0,
@@ -140,19 +38,19 @@
       ]
     },
     {
-      "id": "web-b1baaf4200f3",
-      "title": "BMW Z3 2001 (51) (E46) 2.2i Roadster For Sale",
-      "description": "2001 BMW Z3 Blue Manual, 5 speed Right Hand Drive in London, England, United Kingdom - For Sale | Car & Classic, £5995 ## About this BMW Z3 ...",
-      "url": "https://www.carandclassic.com/za/car/C2115735",
+      "id": "web-d358a226b716",
+      "title": "143 bhp 62000 mls BMW Z3 1.9i 5 speed manual",
+      "description": "1997 BMW Z3 Red Manual, 5 speed Right Hand Drive in Sheffield, England, United Kingdom - For Sale | Car & Classic, £4250 Fantastic Z3 Roadster 1.9 litre ...",
+      "url": "https://www.carandclassic.com/l/C1985082",
       "source": "Car & Classic",
       "price": 0,
       "mileage": 0,
-      "year": 2001,
-      "engine": "2.2",
+      "year": 1997,
+      "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-20T12:01:31.025854+00:00",
+      "foundAt": "2026-12-21T14:59:32.773339+00:00",
       "isDemo": false,
-      "expectedPrice": 6500,
+      "expectedPrice": 4200,
       "priceDifference": 0,
       "dealScore": 5.7,
       "conditionScore": 3.4,
@@ -172,22 +70,22 @@
     {
       "id": "web-d0d68c6d60df",
       "title": "1969 Triumph TR6 - Boats - Brucefield, Ontario - Facebook",
-      "description": "1969 Triumph TR6 in fair shape, lots of extras, roll bar , spoked rims, new carpet etc. Condition Used - Fair. BMW Z3 for sale - Used - CA$8,000 in Sarnia, ...",
-      "url": "https://www.google.com/goto?url=CAESeAHEIkXXQIV9euLqlpkePHR5dc4Z5fMFmtXZTANoIiROvAgc7hdbrk8gdi15bdnm4Gw71XR1aKlz7czRz69FTpY9VfE0O7QExDrDbPeVTViVSBtHC8cGDm6BQbVX6JAkhtKoULsmm9yb2BZB6ivUAZ33lLsQvQ15pw&gsessionid=thFOSV1gqitDgVAHxJp27TDxYUzQ4mxZumwEQcLVkEUemMEZeWs-fQ",
+      "description": "1969 Triumph TR6 in fair shape, lots of extras, roll bar , spoked rims, new carpet etc … 1998 BMW Z3 for sale - Used - CA$8,000 in Sarnia, ON CA$8,000. ...",
+      "url": "https://www.google.com/goto?url=CAESeAHEIkXXIYLMAGCwrZxBKshFl1FYKC21985B4IGyacgrgODa9yM3wPfClTISRO19Hetb8yJVWZkW_xKrNUvzPb8TPFHgS3-Rstvuau6WHB9G06CkDOrv6R1-7jOxhjCYG02vxNMJP7lx3sA2OO_q9g2B1vfrajSIXg&gsessionid=75_kFAFpdUafm0RdoR6j_oFaB26b9q0Mjn8gIY2LiJOgLrVIo6WfcA",
       "source": "Facebook",
       "price": 0,
       "mileage": 0,
-      "year": 0,
+      "year": 1998,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-20T12:01:40.095874+00:00",
+      "foundAt": "2026-12-21T14:59:41.817102+00:00",
       "isDemo": false,
-      "expectedPrice": 5800,
+      "expectedPrice": 5650,
       "priceDifference": 0,
       "dealScore": 5.7,
       "conditionScore": 3.4,
       "overallScore": 4.7,
-      "confidence": 15,
+      "confidence": 30,
       "reasons": [
         {
           "text": "Service evidence is not stated",
@@ -210,7 +108,7 @@
       "year": 1999,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-20T12:01:35.032583+00:00",
+      "foundAt": "2026-12-21T14:59:37.646834+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -240,7 +138,7 @@
       "year": 0,
       "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-20T12:01:35.032650+00:00",
+      "foundAt": "2026-12-21T14:59:37.646880+00:00",
       "isDemo": false,
       "expectedPrice": 19000,
       "priceDifference": 0,
@@ -270,7 +168,7 @@
       "year": 0,
       "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-20T12:01:35.032693+00:00",
+      "foundAt": "2026-12-21T14:59:37.646904+00:00",
       "isDemo": false,
       "expectedPrice": 19000,
       "priceDifference": 0,
@@ -290,25 +188,29 @@
       ]
     },
     {
-      "id": "web-d942049979a9",
-      "title": "Used BMW Z3 for Sale in England | Car Parts",
-      "description": "Find used bmw z3 in England on Gumtree. Compare compatibility, condition and prices across local listings, then contact sellers directly.",
-      "url": "https://www.gumtree.com/cars-vans-motorbikes/motors-parts/uk/england/srpsearch+bmw-z3",
-      "source": "Gumtree",
+      "id": "web-b2e97e6f307b",
+      "title": "Bmw Z3 Roadster 2.0 - Cars & Trucks",
+      "description": "1999 BMW Z3 Roadster 2.0 in Titan Silver Metallic a shade that catches light cleanly and ages with quiet distinction. Presented in the LCI specification ...",
+      "url": "https://www.facebook.com/marketplace/item/1022057223729131/",
+      "source": "Facebook",
       "price": 0,
       "mileage": 0,
-      "year": 0,
-      "engine": "unknown",
+      "year": 1999,
+      "engine": "2.0",
       "location": "",
-      "foundAt": "2026-12-20T12:01:38.043630+00:00",
+      "foundAt": "2026-12-21T14:59:41.816970+00:00",
       "isDemo": false,
-      "expectedPrice": 5800,
+      "expectedPrice": 5200,
       "priceDifference": 0,
       "dealScore": 5.7,
-      "conditionScore": 3.4,
-      "overallScore": 4.7,
-      "confidence": 15,
+      "conditionScore": 1.0,
+      "overallScore": 3.6,
+      "confidence": 60,
       "reasons": [
+        {
+          "text": "Insurance category / write-off wording",
+          "type": "negative"
+        },
         {
           "text": "Service evidence is not stated",
           "type": "neutral"
@@ -320,25 +222,29 @@
       ]
     },
     {
-      "id": "web-b2e97e6f307b",
-      "title": "Bmw Z3 Roadster 2.0 - Cars & Trucks",
-      "description": "1999 BMW Z3 Roadster 2.0 in Titan Silver Metallic … the cabin is finished in black leather, paired with an M-Sport steering wheel",
-      "url": "https://www.facebook.com/marketplace/item/1022057223729131/",
-      "source": "Facebook",
-      "price": 0,
-      "mileage": 0,
-      "year": 1999,
-      "engine": "2.0",
+      "id": "web-fd0a376acadb",
+      "title": "BMW Z3 roadster For Sale",
+      "description": "2001 BMW Z3M Roadster - S54 Engine - 1 of 70 - 52,000 Miles. 3246cc · Petrol · 52,000 miles · Manual · 5 speed · RHD. £34,995 ; 1998 BMW Z3 M Roadster. 3201cc · ...",
+      "url": "https://www.carandclassic.com/list/10/z3+roadster/",
+      "source": "Car & Classic",
+      "price": 34995,
+      "mileage": 52000,
+      "year": 2001,
+      "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-20T12:01:40.095446+00:00",
+      "foundAt": "2026-12-21T14:59:32.773127+00:00",
       "isDemo": false,
-      "expectedPrice": 5200,
-      "priceDifference": 0,
-      "dealScore": 5.7,
+      "expectedPrice": 20850,
+      "priceDifference": -68,
+      "dealScore": 1.0,
       "conditionScore": 3.4,
-      "overallScore": 4.7,
-      "confidence": 45,
+      "overallScore": 2.1,
+      "confidence": 85,
       "reasons": [
+        {
+          "text": "68% above the modelled benchmark",
+          "type": "negative"
+        },
         {
           "text": "Service evidence is not stated",
           "type": "neutral"
@@ -360,7 +266,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-20T12:01:33.044483+00:00",
+      "foundAt": "2026-12-21T14:59:34.657902+00:00",
       "isDemo": false,
       "expectedPrice": 6500,
       "priceDifference": -100,
@@ -371,74 +277,6 @@
       "reasons": [
         {
           "text": "100% above the modelled benchmark",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-41418674e309",
-      "title": "Used 2001 BMW Z3 for sale",
-      "description": "BMW Z3 2.2i Roadster 2dr Petrol Automatic (229 g/km, 170 bhp). £10,990or finance this car. Home Delivery",
-      "url": "https://www.pistonheads.com/buy/listing/20672505",
-      "source": "PistonHeads",
-      "price": 10990,
-      "mileage": 0,
-      "year": 2001,
-      "engine": "2.2",
-      "location": "",
-      "foundAt": "2026-12-20T12:01:33.044543+00:00",
-      "isDemo": false,
-      "expectedPrice": 6500,
-      "priceDifference": -69,
-      "dealScore": 1.0,
-      "conditionScore": 3.4,
-      "overallScore": 2.1,
-      "confidence": 65,
-      "reasons": [
-        {
-          "text": "69% above the modelled benchmark",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-f52a418fae4e",
-      "title": "Used 1997 BMW Z3 for sale",
-      "description": "1997 BMW Z3. 1997 BMW Z SERIES Z3 ROADSTER. £9,995or finance this car. Home Delivery Click & Collect. Mileage: 46,000 mi. Engine: 1.9L. Horsepower: 138 BHP.",
-      "url": "https://www.pistonheads.com/buy/listing/20742133",
-      "source": "PistonHeads",
-      "price": 9995,
-      "mileage": 0,
-      "year": 1997,
-      "engine": "1.9",
-      "location": "",
-      "foundAt": "2026-12-20T12:01:33.044595+00:00",
-      "isDemo": false,
-      "expectedPrice": 4200,
-      "priceDifference": -138,
-      "dealScore": 1.0,
-      "conditionScore": 3.4,
-      "overallScore": 2.1,
-      "confidence": 65,
-      "reasons": [
-        {
-          "text": "138% above the modelled benchmark",
           "type": "negative"
         },
         {
