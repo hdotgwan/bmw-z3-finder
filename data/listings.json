@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:37:59.442378+00:00",
+  "generatedAt": "2026-12-24T13:43:34.510848+00:00",
   "mode": "live",
   "warnings": [
     "No usable Auto Trader previews were returned today.",
@@ -18,7 +18,7 @@
       "year": 0,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-23T13:37:59.437904+00:00",
+      "foundAt": "2026-12-24T13:43:34.506904+00:00",
       "isDemo": false,
       "expectedPrice": 4000,
       "priceDifference": 70,
@@ -52,7 +52,7 @@
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-23T13:37:59.437942+00:00",
+      "foundAt": "2026-12-24T13:43:34.506938+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 67,
@@ -76,17 +76,51 @@
       ]
     },
     {
+      "id": "web-99be784f1b57",
+      "title": "Used Bmw z3 for Sale in Northern Ireland - Cars",
+      "description": "Find amazing local prices on Bmw z3 for sale in Northern Ireland ・ £4,995 2001 BMW Z3 2.2i Roadster 2dr Petrol Manual ・ 2001 BMW Z3 3.0i Roadster",
+      "url": "https://www.gumtree.com/cars-vans-motorbikes/cars/uk/northern-ireland/srpsearch+bmw+z3",
+      "source": "Gumtree",
+      "price": 4995,
+      "mileage": 0,
+      "year": 2001,
+      "engine": "2.2",
+      "location": "",
+      "foundAt": "2026-12-24T13:43:32.278759+00:00",
+      "isDemo": false,
+      "expectedPrice": 6500,
+      "priceDifference": 23,
+      "dealScore": 9.5,
+      "conditionScore": 3.4,
+      "overallScore": 6.8,
+      "confidence": 65,
+      "reasons": [
+        {
+          "text": "23% below the modelled benchmark",
+          "type": "positive"
+        },
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
       "id": "web-d0d68c6d60df",
       "title": "1969 Triumph TR6 - Boats - Brucefield, Ontario - Facebook",
       "description": "1969 Triumph TR6 in fair shape, lots of extras, roll bar , spoked rims, new carpet etc. Condition Used - Fair. BMW Z3 for sale - Used - CA$8,000 in Sarnia, ...",
-      "url": "https://www.google.com/goto?url=CAESeAHEIkXXQY9PsM6FVQVgXEV95HnmEfGQMZFvepoubcVg4M9FG1VEuqz8k1i0dyIFnvGWmtPPitqNiR8YiIe_n-GsoG7VC9mtnZJtu3YR8fPxryA_9qCv8KDsJB1Yc1oR5Saip7lK-bvjVZoRyYGR-W52KZ-bjWB55A&gsessionid=434qgkEiZAPJ5w7-tpGqfpdXefU8RQauZEHFnOV92nMsXg-18qAjaw",
+      "url": "https://www.google.com/goto?url=CAESeAHEIkXXuVuFFf3_cwBJQpWxfLw2JTlhzP_d8lSyNBHj8QCSBEKlgTTO0_qQoYwWORL1az6e6g7m66-RFyda3QwxBJtUeAYL5wsxhQ4cxlYWk9xY1PNXRVA9aFyGp9a5vP2Ci0nAoMkjSPcJFW7q4NyRSvFv5cTBiA&gsessionid=BX0Da9Di0U5mZJD_qYMgRdxMWLEdWwXWoL9l4-7IhriCOAm3Je7gQw",
       "source": "Facebook",
       "price": 0,
       "mileage": 0,
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-23T13:37:59.437984+00:00",
+      "foundAt": "2026-12-24T13:43:34.506988+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -108,7 +142,7 @@
     {
       "id": "web-6442acda20de",
       "title": "1999 BMW Z3 Roadster price list & specifications booklet - -",
-      "description": "An original 1999 BMW Z3 Roadster car price list & specifications booklet for the cars sold in the England. It is a 10 page booklet the was published by BMW GB.",
+      "description": "£15.03or Best. An original 1999 BMW Z3 Roadster car price list & specifications booklet for the cars sold in the England. It is a 10 page booklet the was ...",
       "url": "https://www.ebay.co.uk/itm/264720318952",
       "source": "eBay",
       "price": 0,
@@ -116,7 +150,7 @@
       "year": 1999,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-23T13:37:54.441905+00:00",
+      "foundAt": "2026-12-24T13:43:29.464593+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -146,7 +180,37 @@
       "year": 0,
       "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-23T13:37:54.441930+00:00",
+      "foundAt": "2026-12-24T13:43:29.464638+00:00",
+      "isDemo": false,
+      "expectedPrice": 19000,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 30,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "web-074829ad12e3",
+      "title": "Genuine BMW Z3 M Roadster Z3 1.8 1.9 2.0 2.2i 2.5 ...",
+      "description": "Genuine BMW Z3 M Roadster. Item is genuine BMW OEM and extremely well made with the gloss carbon looking stunning.",
+      "url": "https://www.ebay.co.uk/itm/167682932989",
+      "source": "eBay",
+      "price": 0,
+      "mileage": 0,
+      "year": 0,
+      "engine": "3.2",
+      "location": "",
+      "foundAt": "2026-12-24T13:43:29.464662+00:00",
       "isDemo": false,
       "expectedPrice": 19000,
       "priceDifference": 0,
@@ -176,7 +240,7 @@
       "year": 1999,
       "engine": "2.0",
       "location": "",
-      "foundAt": "2026-12-23T13:37:59.437847+00:00",
+      "foundAt": "2026-12-24T13:43:34.506849+00:00",
       "isDemo": false,
       "expectedPrice": 5200,
       "priceDifference": 0,
@@ -196,61 +260,27 @@
       ]
     },
     {
-      "id": "web-c2763509289b",
-      "title": "Burago 1/18 - 1996 BMW Z3 M Roadster - Red",
-      "description": "Burago 1/18 scale 1996 BMW Z3 M Roadster model in bright red. In original condition with opening parts - one of the rear wheels is slightly damaged.",
-      "url": "https://www.ebay.co.uk/itm/237254988416",
-      "source": "eBay",
-      "price": 0,
-      "mileage": 0,
-      "year": 1996,
-      "engine": "3.2",
-      "location": "",
-      "foundAt": "2026-12-23T13:37:54.441856+00:00",
-      "isDemo": false,
-      "expectedPrice": 17600,
-      "priceDifference": 0,
-      "dealScore": 5.7,
-      "conditionScore": 1.0,
-      "overallScore": 3.6,
-      "confidence": 60,
-      "reasons": [
-        {
-          "text": "Damage or accident mentioned",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
       "id": "web-fd0a376acadb",
       "title": "BMW Z3 roadster For Sale",
-      "description": "2001 BMW Z3M Roadster - S54 Engine - 1 of 70 - 52,000 Miles. 3246cc · Petrol · 52,000 miles · Manual · 5 speed · RHD. £34,995 ; 1998 BMW Z3 M Roadster. 3201cc · ...",
+      "description": "2000 BMW Z3 2.8 Roadster - 1 Owner and 43k miles! 2793cc · Petrol · 43,738 miles · Manual · 5 speed · RHD Pre-bids Starts:27. RHD £18,950",
       "url": "https://www.carandclassic.com/list/10/z3+roadster/",
       "source": "Car & Classic",
-      "price": 34995,
-      "mileage": 52000,
-      "year": 2001,
-      "engine": "3.2",
+      "price": 18950,
+      "mileage": 43738,
+      "year": 2000,
+      "engine": "2.8",
       "location": "",
-      "foundAt": "2026-12-23T13:37:49.036982+00:00",
+      "foundAt": "2026-12-24T13:43:24.855413+00:00",
       "isDemo": false,
-      "expectedPrice": 20850,
-      "priceDifference": -68,
+      "expectedPrice": 8300,
+      "priceDifference": -128,
       "dealScore": 1.0,
       "conditionScore": 3.4,
       "overallScore": 2.1,
       "confidence": 85,
       "reasons": [
         {
-          "text": "68% above the modelled benchmark",
+          "text": "128% above the modelled benchmark",
           "type": "negative"
         },
         {
@@ -274,7 +304,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-23T13:37:51.308993+00:00",
+      "foundAt": "2026-12-24T13:43:27.272189+00:00",
       "isDemo": false,
       "expectedPrice": 6500,
       "priceDifference": -100,
@@ -308,7 +338,7 @@
       "year": 1997,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-23T13:37:51.309052+00:00",
+      "foundAt": "2026-12-24T13:43:27.272235+00:00",
       "isDemo": false,
       "expectedPrice": 4200,
       "priceDifference": -138,
@@ -342,7 +372,7 @@
       "year": 2001,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-23T13:37:51.309078+00:00",
+      "foundAt": "2026-12-24T13:43:27.272257+00:00",
       "isDemo": false,
       "expectedPrice": 5300,
       "priceDifference": -125,
