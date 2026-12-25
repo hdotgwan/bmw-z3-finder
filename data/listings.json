@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:43:34.510848+00:00",
+  "generatedAt": "2026-12-25T13:36:44.428629+00:00",
   "mode": "live",
   "warnings": [
     "No usable Auto Trader previews were returned today.",
@@ -18,7 +18,7 @@
       "year": 0,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-24T13:43:34.506904+00:00",
+      "foundAt": "2026-12-25T13:36:44.424806+00:00",
       "isDemo": false,
       "expectedPrice": 4000,
       "priceDifference": 70,
@@ -52,7 +52,7 @@
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-24T13:43:34.506938+00:00",
+      "foundAt": "2026-12-25T13:36:44.424841+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 67,
@@ -86,7 +86,7 @@
       "year": 2001,
       "engine": "2.2",
       "location": "",
-      "foundAt": "2026-12-24T13:43:32.278759+00:00",
+      "foundAt": "2026-12-25T13:36:42.623807+00:00",
       "isDemo": false,
       "expectedPrice": 6500,
       "priceDifference": 23,
@@ -113,14 +113,14 @@
       "id": "web-d0d68c6d60df",
       "title": "1969 Triumph TR6 - Boats - Brucefield, Ontario - Facebook",
       "description": "1969 Triumph TR6 in fair shape, lots of extras, roll bar , spoked rims, new carpet etc. Condition Used - Fair. BMW Z3 for sale - Used - CA$8,000 in Sarnia, ...",
-      "url": "https://www.google.com/goto?url=CAESeAHEIkXXuVuFFf3_cwBJQpWxfLw2JTlhzP_d8lSyNBHj8QCSBEKlgTTO0_qQoYwWORL1az6e6g7m66-RFyda3QwxBJtUeAYL5wsxhQ4cxlYWk9xY1PNXRVA9aFyGp9a5vP2Ci0nAoMkjSPcJFW7q4NyRSvFv5cTBiA&gsessionid=BX0Da9Di0U5mZJD_qYMgRdxMWLEdWwXWoL9l4-7IhriCOAm3Je7gQw",
+      "url": "https://www.google.com/goto?url=CAESeAHEIkXXZE8jTrRBGMWUKlkWGIH8mf7Q5LD05ooEWhldCkFg62mOrQy__CT-j1VdrkZRqnFOG-YUG5KzawE-kNx2DCNohvAtMPmKfPCimWfRFt9UiSoME7N4Y7IfqLZzhy_WOlPzx9gosr5RhCuoUZqv7GqliwFaaw&gsessionid=DS7Xe-ht4-ZFONDuujmbR9teQtsDZrNUkKpi5xJoQsegdr7Fhuwr-A",
       "source": "Facebook",
       "price": 0,
       "mileage": 0,
       "year": 0,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-24T13:43:34.506988+00:00",
+      "foundAt": "2026-12-25T13:36:44.424879+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -140,9 +140,39 @@
       ]
     },
     {
+      "id": "web-e6d5e15239ff",
+      "title": "BMW Z3 2.8 roadster For Sale",
+      "description": "Looking to buy a BMW Z3 2.8 roadster? BMW Z3 E36 2.8 Roadster 2799cc · Petrol · 57,700 kilometres · Manual · 5 speed · LHD €25,990",
+      "url": "https://www.carandclassic.com/list/10/z3%202.8%20roadster/",
+      "source": "Car & Classic",
+      "price": 0,
+      "mileage": 0,
+      "year": 0,
+      "engine": "2.8",
+      "location": "",
+      "foundAt": "2026-12-25T13:36:34.975883+00:00",
+      "isDemo": false,
+      "expectedPrice": 7600,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 30,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
       "id": "web-6442acda20de",
       "title": "1999 BMW Z3 Roadster price list & specifications booklet - -",
-      "description": "£15.03or Best. An original 1999 BMW Z3 Roadster car price list & specifications booklet for the cars sold in the England. It is a 10 page booklet the was ...",
+      "description": "An original 1999 BMW Z3 Roadster car price list & specifications booklet for the cars sold in the England. It is a 10 page booklet the was published by BMW GB.",
       "url": "https://www.ebay.co.uk/itm/264720318952",
       "source": "eBay",
       "price": 0,
@@ -150,7 +180,7 @@
       "year": 1999,
       "engine": "unknown",
       "location": "",
-      "foundAt": "2026-12-24T13:43:29.464593+00:00",
+      "foundAt": "2026-12-25T13:36:39.529919+00:00",
       "isDemo": false,
       "expectedPrice": 5800,
       "priceDifference": 0,
@@ -180,7 +210,7 @@
       "year": 0,
       "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-24T13:43:29.464638+00:00",
+      "foundAt": "2026-12-25T13:36:39.529959+00:00",
       "isDemo": false,
       "expectedPrice": 19000,
       "priceDifference": 0,
@@ -202,7 +232,7 @@
     {
       "id": "web-074829ad12e3",
       "title": "Genuine BMW Z3 M Roadster Z3 1.8 1.9 2.0 2.2i 2.5 ...",
-      "description": "Genuine BMW Z3 M Roadster. Item is genuine BMW OEM and extremely well made with the gloss carbon looking stunning.",
+      "description": "Item is genuine BMW OEM and extremely well made with the gloss carbon looking stunning. I purchased from this seller as cheaper than buying in uk & although ...",
       "url": "https://www.ebay.co.uk/itm/167682932989",
       "source": "eBay",
       "price": 0,
@@ -210,7 +240,7 @@
       "year": 0,
       "engine": "3.2",
       "location": "",
-      "foundAt": "2026-12-24T13:43:29.464662+00:00",
+      "foundAt": "2026-12-25T13:36:39.529984+00:00",
       "isDemo": false,
       "expectedPrice": 19000,
       "priceDifference": 0,
@@ -218,6 +248,36 @@
       "conditionScore": 3.4,
       "overallScore": 4.7,
       "confidence": 30,
+      "reasons": [
+        {
+          "text": "Service evidence is not stated",
+          "type": "neutral"
+        },
+        {
+          "text": "Corrosion condition is not stated",
+          "type": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "web-b37fc5d40271",
+      "title": "35 ads Used BMW Z3 Cars for Sale Across the UK",
+      "description": "Find used bmw z3 cars for sale across the uk on Gumtree. Compare local listings, prices and condition, then contact sellers directly.",
+      "url": "https://www.gumtree.com/cars-vans-motorbikes/cars/uk/srpsearch+bmw-z3-in",
+      "source": "Gumtree",
+      "price": 0,
+      "mileage": 0,
+      "year": 0,
+      "engine": "unknown",
+      "location": "",
+      "foundAt": "2026-12-25T13:36:42.623732+00:00",
+      "isDemo": false,
+      "expectedPrice": 5800,
+      "priceDifference": 0,
+      "dealScore": 5.7,
+      "conditionScore": 3.4,
+      "overallScore": 4.7,
+      "confidence": 15,
       "reasons": [
         {
           "text": "Service evidence is not stated",
@@ -240,7 +300,7 @@
       "year": 1999,
       "engine": "2.0",
       "location": "",
-      "foundAt": "2026-12-24T13:43:34.506849+00:00",
+      "foundAt": "2026-12-25T13:36:44.424738+00:00",
       "isDemo": false,
       "expectedPrice": 5200,
       "priceDifference": 0,
@@ -249,74 +309,6 @@
       "overallScore": 4.7,
       "confidence": 45,
       "reasons": [
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-fd0a376acadb",
-      "title": "BMW Z3 roadster For Sale",
-      "description": "2000 BMW Z3 2.8 Roadster - 1 Owner and 43k miles! 2793cc · Petrol · 43,738 miles · Manual · 5 speed · RHD Pre-bids Starts:27. RHD £18,950",
-      "url": "https://www.carandclassic.com/list/10/z3+roadster/",
-      "source": "Car & Classic",
-      "price": 18950,
-      "mileage": 43738,
-      "year": 2000,
-      "engine": "2.8",
-      "location": "",
-      "foundAt": "2026-12-24T13:43:24.855413+00:00",
-      "isDemo": false,
-      "expectedPrice": 8300,
-      "priceDifference": -128,
-      "dealScore": 1.0,
-      "conditionScore": 3.4,
-      "overallScore": 2.1,
-      "confidence": 85,
-      "reasons": [
-        {
-          "text": "128% above the modelled benchmark",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-9905375b3cf8",
-      "title": "Used 2001 BMW Z3 for sale",
-      "description": "BMW Z3 2.2i Sapphire Edition Limited Edition Roadster 2dr Petrol Manual (222 g/km, 170 bhp). £12,990or finance this car. Home Delivery",
-      "url": "https://www.pistonheads.com/buy/listing/18723588",
-      "source": "PistonHeads",
-      "price": 12990,
-      "mileage": 0,
-      "year": 2001,
-      "engine": "2.2",
-      "location": "",
-      "foundAt": "2026-12-24T13:43:27.272189+00:00",
-      "isDemo": false,
-      "expectedPrice": 6500,
-      "priceDifference": -100,
-      "dealScore": 1.0,
-      "conditionScore": 3.4,
-      "overallScore": 2.1,
-      "confidence": 65,
-      "reasons": [
-        {
-          "text": "100% above the modelled benchmark",
-          "type": "negative"
-        },
         {
           "text": "Service evidence is not stated",
           "type": "neutral"
@@ -338,7 +330,7 @@
       "year": 1997,
       "engine": "1.9",
       "location": "",
-      "foundAt": "2026-12-24T13:43:27.272235+00:00",
+      "foundAt": "2026-12-25T13:36:37.719807+00:00",
       "isDemo": false,
       "expectedPrice": 4200,
       "priceDifference": -138,
@@ -349,40 +341,6 @@
       "reasons": [
         {
           "text": "138% above the modelled benchmark",
-          "type": "negative"
-        },
-        {
-          "text": "Service evidence is not stated",
-          "type": "neutral"
-        },
-        {
-          "text": "Corrosion condition is not stated",
-          "type": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "web-6d2d8501824f",
-      "title": "Used 2001 BMW Z3 for sale",
-      "description": "2001 Y BMW Z3 1.9 Z3 ROADSTER 2D 117 BHP for sale on PistonHeads. £11,950 Mileage 26,000 mi. This car is no longer available for purchase. OFFERED WITH 12 ...",
-      "url": "https://www.pistonheads.com/buy/listing/16968736",
-      "source": "PistonHeads",
-      "price": 11950,
-      "mileage": 11950,
-      "year": 2001,
-      "engine": "1.9",
-      "location": "",
-      "foundAt": "2026-12-24T13:43:27.272257+00:00",
-      "isDemo": false,
-      "expectedPrice": 5300,
-      "priceDifference": -125,
-      "dealScore": 1.0,
-      "conditionScore": 3.4,
-      "overallScore": 2.1,
-      "confidence": 85,
-      "reasons": [
-        {
-          "text": "125% above the modelled benchmark",
           "type": "negative"
         },
         {
